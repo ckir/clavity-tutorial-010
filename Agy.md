@@ -12,13 +12,14 @@
 Fetch and follow the instructions at C:\Users\user\.clavity\agy-pairing-INSTALL.md
 
 ## Assistant
-
+```
 > 💭 Thought for 16.3s (`ANTIGRAVITY_LS_ADDRESS` and `ANTIGRAVITY_CSRF_TOKEN` are explicitly documented environment variables exposed within the shell env...)
+
 > 🔧 Explored 2 files (agy-pairing-INSTALL.md, SKILL.md)
 > 🔧 Ran ($dest = if ($env:CLAVITY_AGY_ENDPOINT) { $env:CLAVITY_AGY_ENDPOINT } else { Join-Path $(if ($env:USERPROFILE) { $env:USERPR...) (ctrl+o to expand)
 
 {"csrf":"4e0bb1db-06ca-4259-b243-c388f2d28c2d","addr":"localhost:64760","published":"2026-12-20T22:52:28.1081587Z"}
-
+```
 ---
 
 ## User
